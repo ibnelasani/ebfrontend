@@ -1,0 +1,76 @@
+/* A4 page setup */
+.a4-page {
+  width: 210mm;
+  height: 260mm;
+  padding: 1mm;
+  margin: 1mm auto;
+  box-sizing: border-box;
+  border: 1px solid #ccc; /* optional for visualization */
+  page-break-after: always; /* force new page when printing */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Admit Card Styling */
+.admit-card {
+  border: 4px solid #333;
+  padding: 1px;
+  width: 80%;
+  height: 90mm;
+  margin-bottom: 5mm;
+  box-sizing: border-box;
+  background: #d2e0da;
+  page-break-inside: avoid;
+ background: url('../../images/admitcard.png') no-repeat center center;
+  background-size: 100% 100%;
+
+  -webkit-print-color-adjust: exact; /* for Chrome/Safari */
+  print-color-adjust: exact;         /* standard */
+ 
+  position: relative;
+
+}
+
+/* Header */
+.admit-card .header {
+  text-align: center;
+  margin-bottom: 0mm;
+  border-bottom: 0px solid #333;
+  padding-bottom: 2mm;
+}
+
+/* Student info section */
+.student-info p,
+.exam-info p {
+  margin: "50px";
+  margin-left: "200px";
+  font-size: 14px;
+}
+
+/* Exam info section */
+.exam-info {
+  margin-top: 3mm;
+  border-top: 1px dashed #666;
+  padding-top: 2mm;
+}
+
+/* Footer / signature */
+.footer {
+  margin-top: 5mm;
+  text-align: right;
+  font-size: 12px;
+}
+
+.name {
+  top: 30mm;
+  left: 110mm;
+  color:rgb(19, 18, 18);
+}
+.field {
+
+  position: absolute;
+  font-size: 16px;
+  
+  font-weight: bold;
+}
