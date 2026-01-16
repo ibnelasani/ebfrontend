@@ -41,7 +41,6 @@ function AdmitCard() {
           {page.map((student) => (
             <div className="admit-card" key={student._id}>
               <div className="header">
-                <h2></h2>
               </div>
               <div className="student-info">
                 <p ><strong>ID:</strong> {student.id}</p>
