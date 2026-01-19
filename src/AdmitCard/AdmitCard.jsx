@@ -14,7 +14,7 @@ function AdmitCard() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://192.168.100.177:3000/stdadmitcard") // your API URL
+    fetch("https://examboard-production-d663.up.railway.app/stdadmitcard") // your API URL
       .then((res) => {
         if (!res.ok) throw new Error("Network response was not ok");
         return res.json();
@@ -39,7 +39,7 @@ function AdmitCard() {
       {pages.map((page, pageIndex) => (
         <div className="a4-page" key={pageIndex}>
           {page.map((student) => (
-            <div className="admit-card" key={student._id}>
+                        <div className="admit-card" key={student._id}>
               <div className="header">
               </div>
               <div className="student-info">
